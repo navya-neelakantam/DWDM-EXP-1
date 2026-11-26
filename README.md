@@ -170,7 +170,7 @@ Use only synthetic, fictional, or appropriately anonymized datasets when publish
 
 ## 👩‍💻 Author
 
-**Likhitha Pemmasani**
+**Neelakantam Navya**
 
 Student | Computer Science and Engineering
 
